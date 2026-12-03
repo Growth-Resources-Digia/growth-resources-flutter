@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Release builds need this to fetch Digia campaigns and story media. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Digia x Flutter"
         android:name="${applicationName}"
