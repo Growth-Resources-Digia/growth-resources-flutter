@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  Source for assets/stories/*.png. Each slide renders at 1080x1920.
+  Regenerate with: tool/design/render.sh
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Inter; font-weight: 500; src: url(../../assets/fonts/Inter-500.ttf); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(../../assets/fonts/Inter-600.ttf); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(../../assets/fonts/Inter-700.ttf); }
+  @font-face { font-family: Inter; font-weight: 800; src: url(../../assets/fonts/Inter-800.ttf); }
+  html, body { margin: 0; padding: 0; background: #000; }
+  .slide {
+    position: relative; width: 1080px; height: 1920px; overflow: hidden;
+    font-family: Inter, sans-serif; color: #fff; box-sizing: border-box;
+    padding: 200px 190px 380px; display: flex; flex-direction: column;
+  }
+  .slide:not(:target) { display: none; }
+  .label { font-weight: 600; font-size: 34px; letter-spacing: 6px; text-transform: uppercase; opacity: .72; }
+  .grow { flex: 1; }
+  .big { font-weight: 800; font-size: 260px; line-height: .9; letter-spacing: -14px; }
+  .mid { font-weight: 800; font-size: 128px; line-height: .95; letter-spacing: -6px; }
+  .lead { font-weight: 700; font-size: 62px; line-height: 1.1; letter-spacing: -2px; margin-top: 40px; }
+  .body { font-weight: 500; font-size: 42px; line-height: 1.35; opacity: .82; margin-top: 36px; max-width: 700px; }
+  .orb { position: absolute; border-radius: 50%; filter: blur(10px); }
+  .ring { position: absolute; border-radius: 50%; border: 3px solid rgba(255,255,255,.16); }
+  .chip {
+    display: inline-block; align-self: flex-start; margin-top: 56px; padding: 22px 36px;
+    border-radius: 999px; background: rgba(255,255,255,.14); font-weight: 600; font-size: 40px;
+    letter-spacing: 1px;
+  }
+  .bars { display: flex; gap: 18px; align-items: flex-end; height: 340px; margin-top: 72px; }
+  .bars div { flex: 1; border-radius: 22px 22px 8px 8px; background: rgba(255,255,255,.24); }
+  .bars div.on { background: #fff; }
+  .content { position: relative; display: flex; flex-direction: column; flex: 1; }
+
+  #s1 { background: radial-gradient(1200px 1200px at 0% 0%, #6C69FF 0%, #4945FF 38%, #1E1B8F 100%); }
+  #s2 { background: linear-gradient(160deg, #0A84FF 0%, #027DFD 40%, #01579B 100%); }
+  #s3 { background: linear-gradient(170deg, #FF7A59 0%, #F2545B 55%, #B3264C 100%); }
+  #s4 { background: linear-gradient(165deg, #12B886 0%, #0B8A6A 60%, #075E4B 100%); }
+  #s5 { background: radial-gradient(1100px 1100px at 100% 100%, #4945FF 0%, #1B1A4A 55%, #0B0A1F 100%); }
+</style>
+</head>
+<body>
+
+<section class="slide" id="s1">
+  <div class="ring" style="width:1300px;height:1300px;right:-620px;top:-260px"></div>
+  <div class="ring" style="width:900px;height:900px;right:-420px;top:-60px"></div>
+  <div class="orb" style="width:520px;height:520px;right:-120px;bottom:300px;background:rgba(84,197,248,.55)"></div>
+  <div class="content">
+    <div class="label">Basket · 2026</div>
+    <div class="grow"></div>
+    <div class="mid">Your year<br>in Basket</div>
+    <div class="body">Six cards on what you bought, what you saved, and a gift for 2027.</div>
+    <div class="chip">Tap to start</div>
+  </div>
+</section>
+
+<section class="slide" id="s2">
+  <div class="ring" style="width:1100px;height:1100px;left:-520px;bottom:-380px"></div>
+  <div class="content">
+    <div class="label">Orders</div>
+    <div class="grow"></div>
+    <div class="big">38</div>
+    <div class="lead">orders this year</div>
+    <div class="body">About one every nine days. March was your busiest month, with seven.</div>
+    <div class="bars">
+      <div style="height:30%"></div><div style="height:45%"></div><div class="on" style="height:100%"></div>
+      <div style="height:40%"></div><div style="height:55%"></div><div style="height:35%"></div>
+      <div style="height:50%"></div><div style="height:30%"></div><div style="height:60%"></div>
+      <div style="height:45%"></div><div style="height:70%"></div><div style="height:65%"></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s3">
+  <div class="orb" style="width:760px;height:760px;right:-260px;top:-200px;background:rgba(255,206,120,.45)"></div>
+  <div class="content">
+    <div class="label">Top category</div>
+    <div class="grow"></div>
+    <div class="mid">Audio</div>
+    <div class="lead">12 of your 38 orders</div>
+    <div class="body">Led by the Aria Headphones, with the Bass Speaker close behind.</div>
+  </div>
+</section>
+
+<section class="slide" id="s4">
+  <div class="ring" style="width:1400px;height:1400px;left:-200px;top:-700px"></div>
+  <div class="ring" style="width:1000px;height:1000px;left:0;top:-500px"></div>
+  <div class="content">
+    <div class="label">Savings</div>
+    <div class="grow"></div>
+    <div class="mid">₹4,820</div>
+    <div class="lead">saved with coupons and sales</div>
+    <div class="body">Your biggest single saving was ₹900, on the Pulse Watch in October.</div>
+  </div>
+</section>
+
+<section class="slide" id="s5">
+  <div class="orb" style="width:640px;height:640px;left:-200px;top:180px;background:rgba(84,197,248,.30)"></div>
+  <div class="content">
+    <div class="label">A gift for 2027</div>
+    <div class="grow"></div>
+    <div class="big">20%</div>
+    <div class="lead">off your first order of 2027</div>
+    <div class="body">Use code HELLO2027 at checkout. Valid until 15 January.</div>
+  </div>
+</section>
+
+</body>
+</html>
