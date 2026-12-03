@@ -9,9 +9,44 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  digia_engage: ^2.4.1
+  flutter_svg: ^2.3.0
+  video_player: ^2.10.1
 
 dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
   flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.7
+  flutter_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/brand/
+    - assets/stories/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-400.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-500.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-600.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-700.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-800.ttf
+          weight: 800
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand/app_icon.png
+  remove_alpha_ios: true
+  min_sdk_android: 24
+
+flutter_native_splash:
+  color: "#0B0A1F"
+  android_12:
+    color: "#0B0A1F"

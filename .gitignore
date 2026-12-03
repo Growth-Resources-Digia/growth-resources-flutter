@@ -43,3 +43,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Digia Engage access key (copy config/digia.example.json to config/digia.json)
+config/digia.json
+
+# Design review renders
+tool/screenshots/out/

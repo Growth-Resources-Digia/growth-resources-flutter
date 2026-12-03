@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="growth_resources_flutter"
+        android:label="Digia x Flutter"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
