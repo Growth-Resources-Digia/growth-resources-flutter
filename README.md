@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="docs/media/hero.png" width="100%"
+       alt="Digia x Flutter: the same in-app story campaign in a Flutter demo store, built with native Flutter code and with Digia Engage">
+</p>
+
 # In-App Campaigns in Flutter: Native Code vs Digia Engage
 
 This repository is a working Flutter app that builds the same in-app
@@ -30,6 +35,8 @@ Android and iOS. Flutter 3.35 or later.
 
 ## Contents
 
+- [See it in action](#see-it-in-action)
+- [Screenshots](#screenshots)
 - [Campaigns in this app](#campaigns-in-this-app)
 - [Run the demo](#run-the-demo)
 - [Use the native code in your app](#use-the-native-code-in-your-app)
@@ -39,6 +46,53 @@ Android and iOS. Flutter 3.35 or later.
 - [Project structure](#project-structure)
 - [FAQ](#faq)
 - [Glossary](#glossary)
+
+## See it in action
+
+<p align="center">
+  <img src="docs/media/demo.gif" width="320"
+       alt="Screen recording of the demo: the steps gate, the native Flutter story, the same story from Digia Engage, the source sheet and X-ray mode">
+</p>
+
+The recording follows one run of the demo on an Android emulator: the
+campaign catalog, the steps page with its checkbox gate, the native story in
+the **Native** tab, the same story served by Digia Engage in the **Digia**
+tab, then the source sheet and X-ray outlines. The blue and indigo frames
+show which build you are looking at.
+
+## Screenshots
+
+**The app**
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/media/screens/01_splash.png" width="200" alt="Digia x Flutter splash screen"><br><sub>Splash</sub></td>
+    <td align="center" width="33%"><img src="docs/media/screens/02_catalog.png" width="200" alt="Campaign library listing the year-end review story campaign"><br><sub>Campaign library</sub></td>
+    <td align="center" width="33%"><img src="docs/media/screens/04_steps_confirmed.png" width="200" alt="Steps page with the native and Digia trigger steps and a confirmed checkbox"><br><sub>Steps gate</sub></td>
+  </tr>
+</table>
+
+**The same campaign, built two ways**
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/media/screens/05_native_home.png" width="190" alt="Native tab: Flutter story strip in the Basket demo store with a blue NATIVE frame"><br><sub>Native: story strip</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/06_native_story.png" width="190" alt="Native Flutter story viewer showing the 38 orders slide"><br><sub>Native: story viewer</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/07_digia_home.png" width="190" alt="Digia tab: the same story strip rendered by the Digia Engage SDK with an indigo DIGIA frame"><br><sub>Digia: story strip</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/08_digia_story.png" width="190" alt="Digia Engage story viewer showing the year in Basket intro slide"><br><sub>Digia: story viewer</sub></td>
+  </tr>
+</table>
+
+**Video stories and source labels**
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/media/screens/09_digia_video.png" width="190" alt="Video slide playing inside the Digia Engage story viewer"><br><sub>Video slide (Digia)</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/10_source_sheet.png" width="190" alt="Source sheet listing the Digia campaigns, their keys, trigger screens and slots"><br><sub>Source sheet</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/11_digia_xray.png" width="190" alt="X-ray mode outlining the DigiaSlot home_stories placement in indigo"><br><sub>X-ray: Digia slot</sub></td>
+    <td align="center" width="25%"><img src="docs/media/screens/12_native_xray.png" width="190" alt="X-ray mode outlining the native StoryStrip widget in blue"><br><sub>X-ray: native widget</sub></td>
+  </tr>
+</table>
 
 ## Campaigns in this app
 
@@ -338,6 +392,21 @@ dart run flutter_launcher_icons
 dart run flutter_native_splash:create
 flutter test tool/screenshots/screens_test.dart --update-goldens
 ```
+
+The README media in `docs/media/` comes from a release build running on an
+Android emulator (Pixel 8 Pro). With the emulator running and the release
+APK installed:
+
+```bash
+tool/media/capture.sh build/media/raw
+tool/media/record.sh build/media/demo_raw.mp4
+CHROME=/path/to/chrome-headless-shell tool/media/render.sh
+```
+
+`capture.sh` and `record.sh` tap through the app with `adb` at Pixel 8 Pro
+coordinates. `render.sh` frames the screenshots, draws the hero banner from
+`tool/media/readme_media.html`, and turns the recording into `demo.gif`. `docs/media/hero.png` is 1280x640, so it also works as the
+repository's social preview image.
 
 ### Tests
 

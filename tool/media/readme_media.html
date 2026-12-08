@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  Source for the README images in docs/media/. Rendered by tool/media/render.sh.
+    #hero          the 1280x640 banner (also usable as the GitHub social preview)
+    #frame=NAME    build/media/raw/NAME.png inside a phone frame
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Inter; font-weight: 500; src: url(../../assets/fonts/Inter-500.ttf); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(../../assets/fonts/Inter-600.ttf); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(../../assets/fonts/Inter-700.ttf); }
+  @font-face { font-family: Inter; font-weight: 800; src: url(../../assets/fonts/Inter-800.ttf); }
+  html, body { margin: 0; padding: 0; background: transparent; font-family: Inter, sans-serif; }
+  .view { display: none; }
+  .view.on { display: block; }
+
+  /* Phone frame */
+  .phone {
+    box-sizing: border-box; background: #0b0a1f; padding: 14px;
+    border-radius: 58px; box-shadow: inset 0 0 0 2px #2a2950;
+  }
+  .phone img { display: block; width: 100%; border-radius: 44px; }
+  #frame .phone { width: 600px; }
+
+  /* Hero */
+  #hero {
+    position: relative; width: 1280px; height: 640px; overflow: hidden; color: #fff;
+    background:
+      radial-gradient(900px 700px at -8% -10%, #3a36d9 0%, #1a1870 42%, rgba(11,10,31,0) 75%),
+      radial-gradient(700px 520px at 104% 110%, rgba(71,197,251,.38) 0%, rgba(71,197,251,0) 70%),
+      #0b0a1f;
+  }
+  .ring { position: absolute; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.07); }
+  .copy { position: absolute; left: 76px; top: 84px; width: 700px; }
+  .lockup { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 22px; }
+  .lockup img { height: 30px; }
+  .lockup .x { opacity: .5; font-weight: 400; margin: 0 6px; }
+  h1 { margin: 58px 0 0; font-size: 50px; line-height: 1.06; letter-spacing: -1.8px; font-weight: 800; }
+  h1 .accent {
+    background: linear-gradient(90deg, #47c5fb 0%, #8f8cff 55%, #c9c7ff 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .lede { margin: 24px 0 0; font-size: 20px; line-height: 1.5; font-weight: 500; color: rgba(255,255,255,.74); max-width: 520px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; max-width: 620px; }
+  .chip {
+    font-size: 15px; font-weight: 600; padding: 9px 15px; border-radius: 999px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14);
+  }
+  .phones { position: absolute; right: 48px; top: 40px; width: 500px; height: 600px; }
+  .phones .device { position: absolute; width: 226px; display: flex; flex-direction: column; align-items: flex-start; }
+  .phones .device .phone { padding: 7px; border-radius: 30px; box-shadow: inset 0 0 0 1.5px #2a2950, 0 30px 60px rgba(0,0,0,.45); }
+  .phones .device .phone img { border-radius: 23px; }
+  .phones .native { left: 14px; top: 34px; transform: rotate(-5deg); }
+  .phones .digia { left: 254px; top: 10px; transform: rotate(4deg); }
+  .tag {
+    order: -1; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px 10px;
+    font-size: 13px; font-weight: 800; letter-spacing: 1.4px; padding: 7px 12px; border-radius: 999px;
+  }
+  .tag img { height: 15px; }
+  .native .tag { background: #027dfd; }
+  .digia .tag { background: #4945ff; }
+  .tag .dot { width: 22px; height: 22px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+  .tag .digia-mark {
+    width: 14px; height: 14px; background: #4945ff;
+    -webkit-mask: url(../../assets/brand/digia_mark.svg) center / contain no-repeat;
+  }
+</style>
+</head>
+<body>
+
+<div class="view" id="frame"><div class="phone"><img id="frame-img" alt=""></div></div>
+
+<div class="view" id="hero">
+  <div class="ring" style="width:900px;height:900px;left:-380px;top:-420px"></div>
+  <div class="ring" style="width:620px;height:620px;left:-240px;top:-280px"></div>
+  <div class="copy">
+    <div class="lockup">
+      <img src="../../assets/brand/digia_mark.svg" alt=""> Digia
+      <span class="x">×</span>
+      <img src="../../assets/brand/flutter_mark.svg" alt=""> Flutter
+    </div>
+    <h1>Flutter in-app campaigns,<br><span class="accent">built two ways</span></h1>
+    <p class="lede">The same campaign in one demo store: hand-written Flutter widgets next to a Digia Engage campaign that ships with no app release.</p>
+    <div class="chips">
+      <span class="chip">In-app stories</span><span class="chip">Nudges</span><span class="chip">Tooltips</span>
+      <span class="chip">PiP video</span><span class="chip">Games</span>
+    </div>
+  </div>
+  <div class="phones">
+    <div class="device native">
+      <div class="phone"><img src="../../build/media/raw/05_native_home.png" alt=""></div>
+      <span class="tag"><span class="dot"><img src="../../assets/brand/flutter_mark.svg" alt=""></span>NATIVE</span>
+    </div>
+    <div class="device digia">
+      <div class="phone"><img src="../../build/media/raw/07_digia_home.png" alt=""></div>
+      <span class="tag"><span class="dot"><span class="digia-mark"></span></span>DIGIA</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  const hash = location.hash.slice(1);
+  if (hash === 'hero') {
+    document.getElementById('hero').classList.add('on');
+  } else if (hash.startsWith('frame=')) {
+    document.getElementById('frame-img').src = '../../build/media/raw/' + hash.slice(6) + '.png';
+    document.getElementById('frame').classList.add('on');
+  }
+</script>
+</body>
+</html>
